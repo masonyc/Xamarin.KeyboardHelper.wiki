@@ -13,7 +13,7 @@ You must init the effect in AppDelegate class under your iOS project to make it 
         {
             global::Xamarin.Forms.Forms.Init();
 
-            Xamarin.EnableKeyboardEffect.iOS.Effects.Init();//write here
+            Xamarin.EnableKeyboardEffect.iOS.Effects.Init();//need this
 
             LoadApplication(new App());
             return base.FinishedLaunching(app, options);
