@@ -3,7 +3,7 @@ This effect provides a way to toggle the software keyboard in Android/iOS platfo
 
 # Prerequisite
 
-- Need Xamarin.Forms version 3.2.0.871581 or above
+- Need Xamarin.Forms version 3 or above
 
 # Setup
 
