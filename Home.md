@@ -1,6 +1,10 @@
 # Xamarin.EnableKeyboardEffect
 This effect provides a way to toggle the software keyboard in Android/iOS platform.
 
+# Prerequisite
+
+- Need Xamarin.Forms version 3.2.0.871581 or above
+
 # Setup
 
 - `Xamarin.EnableKeyboardEffect` Available on NuGet: https://www.nuget.org/packages/Xamarin.EnableKeyboardEffect
