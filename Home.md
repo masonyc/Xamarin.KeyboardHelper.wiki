@@ -1,3 +1,5 @@
+<img src="Screenshots/icon.png" width="64px" >
+
 # Xamarin.EnableKeyboardEffect
 
 This effect provides a way to toggle the software keyboard in Android/iOS platform.
