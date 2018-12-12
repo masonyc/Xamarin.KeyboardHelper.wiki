@@ -9,7 +9,9 @@ You must init the effect in MainActivity class under your android project to mak
         {
             base.OnCreate(savedInstanceState);
             global::Xamarin.Forms.Forms.Init(this, savedInstanceState);
+
             Xamarin.EnableKeyboardEffect.Droid.Effects.Init(this);//need this line to init effect in android
+
             LoadApplication(new App());
         }
 ```
