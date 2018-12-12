@@ -1,6 +1,21 @@
 ## Android
 
-No extra setup required.
+#### Setup
+
+You must init the effect in MainActivity class under your android project to make it works.
+
+```csharp
+        protected override void OnCreate(Bundle savedInstanceState)
+        {
+            TabLayoutResource = Resource.Layout.Tabbar;
+            ToolbarResource = Resource.Layout.Toolbar;
+
+            base.OnCreate(savedInstanceState);
+            global::Xamarin.Forms.Forms.Init(this, savedInstanceState);
+            Xamarin.EnableKeyboardEffect.Droid.Effects.Init(this);//need this line to init effect in android
+            LoadApplication(new App());
+        }
+```
 
 ## iOS
 
