@@ -2,7 +2,7 @@
 
 This plugin includes:
 - KeyboardEnableEffect -- allows user to show/hide softkeyboard on Android/iOS platform in Xamarin.Forms
-- SoftKeyboardService -- check entry's IsAcceptingText status
+- SoftKeyboardService -- check softkeyboard display status
 
 # Building Status
 
